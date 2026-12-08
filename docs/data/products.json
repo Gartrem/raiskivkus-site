@@ -1406,5 +1406,16 @@
     "images": [
       "/product-images/product-116.png"
     ]
+  },
+  {
+    "id": 200,
+    "slug": "domashnie-polufabrikaty",
+    "title": "Домашние полуфабрикаты ручной лепки",
+    "price": "от 210",
+    "category": "Полуфабрикаты",
+    "description": "Позы, манты, хинкали, пельмени, вареники, блины, котлеты, голубцы, сырники. Цены на фото, указаны за 1 кг. Доставка и самовывоз.",
+    "images": [
+      "/product-images/polufabrikaty.jpg"
+    ]
   }
 ]

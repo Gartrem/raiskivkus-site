@@ -1,7 +1,7 @@
 (() => {
   const originalFetch = window.fetch.bind(window);
   const productsFile = "data/products.json";
-  const cacheVersion = "20260917-4";
+  const cacheVersion = "20261209-1";
   window.__RAISKI_MENU_PATCH_VERSION__ = cacheVersion;
 
   const addedProducts = [
