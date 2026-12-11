@@ -1,7 +1,7 @@
 (() => {
   const originalFetch = window.fetch.bind(window);
   const productsFile = "data/products.json";
-  const cacheVersion = "20261209-1";
+  const cacheVersion = "20261211-1";
   window.__RAISKI_MENU_PATCH_VERSION__ = cacheVersion;
 
   const addedProducts = [
@@ -70,6 +70,34 @@
     }
   ];
 
+  const finalPrices = {
+    "roll-akaruj": 350,
+    "chicken-roll-zapechyonnyj": 350,
+    "roll-zapechyonnyj-s-kuritsej": 350,
+    "roll-drakon": 360,
+    "roll-bebi-s-kuritsej": 350,
+    "roll-bonito": 350,
+    "roll-kaliforniya": 330,
+    "roll-vulkan": 360,
+    "roll-chuka-s-kuritsej": 320,
+    "set-mechta": 1300,
+    "set-assorti": 1350,
+    "set-klassika": 1300,
+    "set-rajskoe-naslazhdenie": 1300,
+    "set-miks": 1700,
+    "roll-lava-s-krevetkoj": 350,
+    "roll-lava-s-lososem": 360,
+    "roll-imperator": 360,
+    "roll-zapechennyj-s-kalmarom": 370,
+    "roll-lava-tempura-s-kuritsej": 350,
+    "roll-lava-tempura-s-krevetkoj": 370,
+    "roll-grin-kaliforniya": 360,
+    "roll-fila-lyuks": 600,
+    "roll-tempura-krab": 350,
+    "roll-kislo-sladkaya-krevetka": 380,
+    "roll-teriyaki-tsezar": 340
+  };
+
   const removedSlugs = new Set([
     "shaurma-klassicheskaya",
     "lapsha-wok-tsyplenok-teriyaki"
@@ -111,6 +139,11 @@
 
         if (next.slug === "dopolnitel-nye-dobavki") {
           next.price = 40;
+        }
+
+        // Final prices from the owner's list of 2026-12-11; they override every rule above.
+        if (Object.prototype.hasOwnProperty.call(finalPrices, next.slug)) {
+          next.price = finalPrices[next.slug];
         }
 
         return next;

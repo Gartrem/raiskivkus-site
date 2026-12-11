@@ -1,5 +1,203 @@
 [
   {
+    "id": 141,
+    "slug": "roll-lava-s-krevetkoj",
+    "title": "Ролл Лава с креветкой",
+    "price": 350,
+    "category": "Роллы",
+    "description": "Вес: 250 гр.",
+    "images": [
+      "/product-images/new-lava-krevetka.jpg"
+    ]
+  },
+  {
+    "id": 142,
+    "slug": "roll-lava-s-lososem",
+    "title": "Ролл Лава с лососем",
+    "price": 360,
+    "category": "Роллы",
+    "description": "Вес: 250 гр.",
+    "images": [
+      "/product-images/new-lava-losos.jpg"
+    ]
+  },
+  {
+    "id": 143,
+    "slug": "roll-imperator",
+    "title": "Ролл Император",
+    "price": 360,
+    "category": "Роллы",
+    "description": "Вес: 300 гр.",
+    "images": [
+      "/product-images/new-imperator.jpg"
+    ]
+  },
+  {
+    "id": 144,
+    "slug": "roll-zapechennyj-s-kalmarom",
+    "title": "Ролл запеченный с кальмаром",
+    "price": 370,
+    "category": "Роллы",
+    "description": "Вес: 250 гр.",
+    "images": [
+      "/product-images/new-zapech-kalmar.jpg"
+    ]
+  },
+  {
+    "id": 145,
+    "slug": "roll-lava-tempura-s-kuritsej",
+    "title": "Ролл Лава темпура с курицей",
+    "price": 350,
+    "category": "Роллы",
+    "description": "Вес: 300 гр.",
+    "images": [
+      "/product-images/new-lava-tempura-kurica.jpg"
+    ]
+  },
+  {
+    "id": 146,
+    "slug": "roll-lava-tempura-s-krevetkoj",
+    "title": "Ролл Лава темпура с креветкой",
+    "price": 370,
+    "category": "Роллы",
+    "description": "Вес: 300 гр.",
+    "images": [
+      "/product-images/new-lava-tempura-krevetka.jpg"
+    ]
+  },
+  {
+    "id": 147,
+    "slug": "roll-grin-kaliforniya",
+    "title": "Ролл Грин Калифорния",
+    "price": 360,
+    "category": "Роллы",
+    "description": "Вес: 250 гр.",
+    "images": [
+      "/product-images/new-grin-kaliforniya.jpg"
+    ]
+  },
+  {
+    "id": 148,
+    "slug": "roll-fila-lyuks",
+    "title": "Ролл Фила люкс",
+    "price": 600,
+    "category": "Роллы",
+    "description": "Вес: 300 гр.",
+    "images": [
+      "/product-images/new-fila-lyuks.jpg"
+    ]
+  },
+  {
+    "id": 149,
+    "slug": "roll-tempura-krab",
+    "title": "Ролл Темпура краб",
+    "price": 350,
+    "category": "Роллы",
+    "description": "Вес: 270 гр.",
+    "images": [
+      "/product-images/new-tempura-krab.jpg"
+    ]
+  },
+  {
+    "id": 150,
+    "slug": "roll-kislo-sladkaya-krevetka",
+    "title": "Ролл Кисло-сладкая креветка в панировке",
+    "price": 380,
+    "category": "Роллы",
+    "description": "Вес: 270 гр.",
+    "images": [
+      "/product-images/new-kislo-sladkaya-krevetka.jpg"
+    ]
+  },
+  {
+    "id": 151,
+    "slug": "roll-teriyaki-tsezar",
+    "title": "Ролл Терияки-цезарь",
+    "price": 340,
+    "category": "Роллы",
+    "description": "Вес: 270 гр.",
+    "images": [
+      "/product-images/new-teriyaki-tsezar.jpg"
+    ]
+  },
+  {
+    "id": 152,
+    "slug": "set-zapechennyj-kvartet",
+    "title": "Сет «Запеченный квартет»",
+    "price": 1450,
+    "category": "Сеты",
+    "description": "Вес: 1100 гр.",
+    "images": [
+      "/product-images/new-set-kvartet.jpg"
+    ]
+  },
+  {
+    "id": 153,
+    "slug": "set-fantaziya",
+    "title": "Сет «Фантазия»",
+    "price": 1800,
+    "category": "Сеты",
+    "description": "Вес: 1100 гр.",
+    "images": [
+      "/product-images/new-set-fantaziya.jpg"
+    ]
+  },
+  {
+    "id": 200,
+    "slug": "domashnie-polufabrikaty",
+    "title": "Домашние полуфабрикаты ручной лепки",
+    "price": "от 210",
+    "category": "Полуфабрикаты",
+    "description": "Позы, манты, хинкали, пельмени, вареники, блины, котлеты, голубцы, сырники. Цены на фото, указаны за 1 кг. Доставка и самовывоз.",
+    "images": [
+      "/product-images/polufabrikaty.jpg"
+    ]
+  },
+  {
+    "id": 137,
+    "slug": "kartofel-po-derevenski",
+    "title": "Картофель по-деревенски",
+    "price": 150,
+    "category": "Закуски",
+    "description": "Вес: 100 гр. Подается с соусом тар-тар.",
+    "images": [
+      "/product-images/new-kartofel-derevenski.jpg"
+    ]
+  },
+  {
+    "id": 138,
+    "slug": "pelmeni-fri",
+    "title": "Пельмени фри",
+    "price": 200,
+    "category": "Закуски",
+    "description": "Вес: 100 гр.",
+    "images": [
+      "/product-images/new-pelmeni-fri.jpg"
+    ]
+  },
+  {
+    "id": 139,
+    "slug": "keshbrauny",
+    "title": "Королевы картофельные «Кэшбрауны»",
+    "price": 230,
+    "category": "Закуски",
+    "description": "Вес: 150 гр.",
+    "images": [
+      "/product-images/new-heshbrauny.jpg"
+    ]
+  },
+  {
+    "id": 140,
+    "slug": "kurinoe-file-v-klyare",
+    "title": "Куриное филе в кляре",
+    "price": 260,
+    "category": "Закуски",
+    "description": "Вес: 150 гр.",
+    "images": [
+      "/product-images/new-kurinoe-file.jpg"
+    ]
+  },
+  {
     "id": 1,
     "slug": "filadel-fiya-unagi",
     "title": "Филадельфия унаги",
@@ -1138,9 +1336,9 @@
     "title": "Ролл Чука с курицей",
     "price": 270,
     "category": "Роллы",
-    "description": "\"Нори,рис,сыр,курица,чука сверху.",
+    "description": "\"Нори,рис,сыр,курица,чука сверху. Вес: 250 гр.",
     "images": [
-      "/product-images/product-104.jpg"
+      "/product-images/new-chuka.jpg"
     ]
   },
   {
@@ -1405,17 +1603,6 @@
     "description": "Состав: томатный соус, сыр моцарелла, пепперони, халапеньо.",
     "images": [
       "/product-images/product-116.png"
-    ]
-  },
-  {
-    "id": 200,
-    "slug": "domashnie-polufabrikaty",
-    "title": "Домашние полуфабрикаты ручной лепки",
-    "price": "от 210",
-    "category": "Полуфабрикаты",
-    "description": "Позы, манты, хинкали, пельмени, вареники, блины, котлеты, голубцы, сырники. Цены на фото, указаны за 1 кг. Доставка и самовывоз.",
-    "images": [
-      "/product-images/polufabrikaty.jpg"
     ]
   }
 ]
