@@ -1,7 +1,7 @@
 (() => {
   const originalFetch = window.fetch.bind(window);
   const productsFile = "data/products.json";
-  const cacheVersion = "20261211-1";
+  const cacheVersion = "20261212-1";
   window.__RAISKI_MENU_PATCH_VERSION__ = cacheVersion;
 
   const addedProducts = [
@@ -95,7 +95,16 @@
     "roll-fila-lyuks": 600,
     "roll-tempura-krab": 350,
     "roll-kislo-sladkaya-krevetka": 380,
-    "roll-teriyaki-tsezar": 340
+    "roll-teriyaki-tsezar": 340,
+    "roll-lava-s-kalmarom": 350,
+    "pitstsa-kosmicheskaya-32-sm": 700,
+    "pitstsa-kosmicheskaya-40-sm": 1200,
+    "pitstsa-salyami-32-sm": 650,
+    "pitstsa-salyami-40-sm": 1100,
+    "pitstsa-nyu-jork-32-sm": 700,
+    "pitstsa-nyu-jork-40-sm": 1200,
+    "pitstsa-sytnaya-32-sm": 650,
+    "pitstsa-sytnaya-40-sm": 1100
   };
 
   const removedSlugs = new Set([

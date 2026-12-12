@@ -1,13 +1,112 @@
 [
   {
+    "id": 154,
+    "slug": "roll-lava-s-kalmarom",
+    "title": "Ролл Лава с кальмаром",
+    "price": 350,
+    "category": "Роллы",
+    "description": "Состав: Нори, рис, сыр, кальмар, огурец, сырная шапочка. Вес: 250 гр.",
+    "images": [
+      "/product-images/new-lava-kalmar.jpg"
+    ]
+  },
+  {
+    "id": 155,
+    "slug": "pitstsa-kosmicheskaya-32-sm",
+    "title": "Пицца «Космическая» 32 см",
+    "price": 700,
+    "category": "Пицца",
+    "description": "Состав: Соус чесночный, много моцареллы, бекон, шампиньоны, картофельные шарики, жареный лук.",
+    "images": [
+      "/product-images/new-pizza-kosmicheskaya.jpg"
+    ]
+  },
+  {
+    "id": 156,
+    "slug": "pitstsa-kosmicheskaya-40-sm",
+    "title": "Пицца «Космическая» 40 см",
+    "price": 1200,
+    "category": "Пицца",
+    "description": "Состав: Соус чесночный, много моцареллы, бекон, шампиньоны, картофельные шарики, жареный лук.",
+    "images": [
+      "/product-images/new-pizza-kosmicheskaya.jpg"
+    ]
+  },
+  {
+    "id": 157,
+    "slug": "pitstsa-salyami-32-sm",
+    "title": "Пицца «Салями» 32 см",
+    "price": 650,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, шампиньоны, пепперони, помидор свежий, соус сырный.",
+    "images": [
+      "/product-images/new-pizza-salyami.jpg"
+    ]
+  },
+  {
+    "id": 158,
+    "slug": "pitstsa-salyami-40-sm",
+    "title": "Пицца «Салями» 40 см",
+    "price": 1100,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, шампиньоны, пепперони, помидор свежий, соус сырный.",
+    "images": [
+      "/product-images/new-pizza-salyami.jpg"
+    ]
+  },
+  {
+    "id": 159,
+    "slug": "pitstsa-nyu-jork-32-sm",
+    "title": "Пицца «Нью-Йорк» 32 см",
+    "price": 700,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, халапеньо, охотничьи колбаски, лук, соус тар-тар.",
+    "images": [
+      "/product-images/new-pizza-nyu-jork.jpg"
+    ]
+  },
+  {
+    "id": 160,
+    "slug": "pitstsa-nyu-jork-40-sm",
+    "title": "Пицца «Нью-Йорк» 40 см",
+    "price": 1200,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, халапеньо, охотничьи колбаски, лук, соус тар-тар.",
+    "images": [
+      "/product-images/new-pizza-nyu-jork.jpg"
+    ]
+  },
+  {
+    "id": 161,
+    "slug": "pitstsa-sytnaya-32-sm",
+    "title": "Пицца «Сытная» 32 см",
+    "price": 650,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, бекон, пепперони, мясо цыпленка, шампиньоны, помидор свежий, маслины/оливки.",
+    "images": [
+      "/product-images/new-pizza-sytnaya.jpg"
+    ]
+  },
+  {
+    "id": 162,
+    "slug": "pitstsa-sytnaya-40-sm",
+    "title": "Пицца «Сытная» 40 см",
+    "price": 1100,
+    "category": "Пицца",
+    "description": "Состав: Соус томатный, моцарелла, бекон, пепперони, мясо цыпленка, шампиньоны, помидор свежий, маслины/оливки.",
+    "images": [
+      "/product-images/new-pizza-sytnaya.jpg"
+    ]
+  },
+  {
     "id": 141,
     "slug": "roll-lava-s-krevetkoj",
     "title": "Ролл Лава с креветкой",
     "price": 350,
     "category": "Роллы",
-    "description": "Вес: 250 гр.",
+    "description": "Состав: Нори, рис, сыр, креветка, сырная шапочка. Вес: 250 гр.",
     "images": [
-      "/product-images/new-lava-krevetka.jpg"
+      "/product-images/new-lava-krevetka-2.jpg"
     ]
   },
   {
@@ -16,7 +115,7 @@
     "title": "Ролл Лава с лососем",
     "price": 360,
     "category": "Роллы",
-    "description": "Вес: 250 гр.",
+    "description": "Состав: Нори, рис, сыр, лосось, сырная шапочка. Вес: 250 гр.",
     "images": [
       "/product-images/new-lava-losos.jpg"
     ]
@@ -27,7 +126,7 @@
     "title": "Ролл Император",
     "price": 360,
     "category": "Роллы",
-    "description": "Вес: 300 гр.",
+    "description": "Состав: Нори, рис, огурец, сыр, лосось, сырная шапочка, икра масаго, панировочные сухари, кляр. Вес: 300 гр.",
     "images": [
       "/product-images/new-imperator.jpg"
     ]
@@ -38,7 +137,7 @@
     "title": "Ролл запеченный с кальмаром",
     "price": 370,
     "category": "Роллы",
-    "description": "Вес: 250 гр.",
+    "description": "Состав: Нори, рис, кальмар, сыр, сырная шапочка, кунжут, соус терияки. Вес: 250 гр.",
     "images": [
       "/product-images/new-zapech-kalmar.jpg"
     ]
@@ -49,7 +148,7 @@
     "title": "Ролл Лава темпура с курицей",
     "price": 350,
     "category": "Роллы",
-    "description": "Вес: 300 гр.",
+    "description": "Состав: Нори, рис, курица, сыр, огурец, панировочные сухари, кляр, сырная шапочка. Вес: 300 гр.",
     "images": [
       "/product-images/new-lava-tempura-kurica.jpg"
     ]
@@ -60,7 +159,7 @@
     "title": "Ролл Лава темпура с креветкой",
     "price": 370,
     "category": "Роллы",
-    "description": "Вес: 300 гр.",
+    "description": "Состав: Нори, рис, креветка, сыр, панировочные сухари, кляр, сырная шапочка. Вес: 300 гр.",
     "images": [
       "/product-images/new-lava-tempura-krevetka.jpg"
     ]
@@ -71,7 +170,7 @@
     "title": "Ролл Грин Калифорния",
     "price": 360,
     "category": "Роллы",
-    "description": "Вес: 250 гр.",
+    "description": "Состав: Нори, рис, сыр, огурец, лосось, икра масаго зелёная. Вес: 250 гр.",
     "images": [
       "/product-images/new-grin-kaliforniya.jpg"
     ]
@@ -82,7 +181,7 @@
     "title": "Ролл Фила люкс",
     "price": 600,
     "category": "Роллы",
-    "description": "Вес: 300 гр.",
+    "description": "Состав: Нори, рис, сыр, угорь, авокадо, жареная креветка, лосось, соус терияки, икра красная. Вес: 300 гр.",
     "images": [
       "/product-images/new-fila-lyuks.jpg"
     ]
@@ -93,7 +192,7 @@
     "title": "Ролл Темпура краб",
     "price": 350,
     "category": "Роллы",
-    "description": "Вес: 270 гр.",
+    "description": "Состав: Нори, рис, огурец, краб, имбирь, сыр, панировочные сухари, кляр. Вес: 270 гр.",
     "images": [
       "/product-images/new-tempura-krab.jpg"
     ]
@@ -104,7 +203,7 @@
     "title": "Ролл Кисло-сладкая креветка в панировке",
     "price": 380,
     "category": "Роллы",
-    "description": "Вес: 270 гр.",
+    "description": "Состав: Нори, рис, сыр, креветка, огурец, панировочные сухари, кляр, кисло-сладкий соус. Вес: 270 гр.",
     "images": [
       "/product-images/new-kislo-sladkaya-krevetka.jpg"
     ]
@@ -115,7 +214,7 @@
     "title": "Ролл Терияки-цезарь",
     "price": 340,
     "category": "Роллы",
-    "description": "Вес: 270 гр.",
+    "description": "Состав: Нори, рис, сыр, томат, курица, сыр чедер, соус терияки. Вес: 270 гр.",
     "images": [
       "/product-images/new-teriyaki-tsezar.jpg"
     ]
@@ -126,7 +225,7 @@
     "title": "Сет «Запеченный квартет»",
     "price": 1450,
     "category": "Сеты",
-    "description": "Вес: 1100 гр.",
+    "description": "Состав: Калифорния, запечённый с курицей, запечённый с кальмаром, запечённый с лососем. Вес: 1100 гр.",
     "images": [
       "/product-images/new-set-kvartet.jpg"
     ]
@@ -137,7 +236,7 @@
     "title": "Сет «Фантазия»",
     "price": 1800,
     "category": "Сеты",
-    "description": "Вес: 1100 гр.",
+    "description": "Состав: Филадельфия с огурцом, запечённый с курицей, Калифорния, Темпура с креветкой. Вес: 1100 гр.",
     "images": [
       "/product-images/new-set-fantaziya.jpg"
     ]
